@@ -1,5 +1,5 @@
 const Result = ({ result }) => {
-  return <button>play {result}</button>;
+  return <div className="text-xl font-bold text-center">{result}</div>;
 };
 
 export default Result;
